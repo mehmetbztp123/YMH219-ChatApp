@@ -254,7 +254,7 @@ namespace ChatClient
 
         private void Form1_FormClosing(object sender, FormClosingEventArgs e)
         {
-            chat.Disconnect();
+             chat.Disconnect();
         }
     }
 }
